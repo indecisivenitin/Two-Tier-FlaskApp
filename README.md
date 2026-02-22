@@ -31,7 +31,28 @@ Docker Image available at:
 
 https://hub.docker.com/r/nitinondevops/two-tier-flask-app
 
+⚙️ How to Run the Project-
+
+
 You can pull it using:
+```bash
+docker compose up --build
+```
+Using Docker Run
+
+If running manually:
+
+docker run -p 5000:5000 \
+-e MYSQL_HOST=mysql \
+-e MYSQL_USER=root \
+-e MYSQL_PASSWORD=yourpassword \
+-e MYSQL_DB=devops \
+nitinondevops/two-tier-flask-app-flask
 
 ```bash
 nitinondevops/two-tier-flask-app-flask
+```
+
+
+
+
